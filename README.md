@@ -34,6 +34,10 @@ My research interests mainly focus in two directions: (1) develop interactive sy
 
 My Research Experience:
 
+- **Research Engineer** — Microsoft (Jan 2027 - )
+  - Advisor: Dr. Haotian Li
+  - Topic: HCI+AI for Productivity + Research Commercialization
+
 - **Research Project Lead (Fully-funded)** — University of Pennsylvania (April 2026 - Present)
   - Advisor: Prof. Andrew Head
   - Topic: Autonomous HCI Research 
