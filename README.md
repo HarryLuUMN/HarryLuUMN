@@ -50,7 +50,7 @@ My Research Experience:
   - Advisor: Prof. Jessica Hullman
   - Topic: Human-AI Collaborative Decision Making in Scientific Research 
 
-- **Research Project Lead** — William & Mary (Nov 2025 - Present)
+- **Research Project Lead** — William & Mary (Nov 2025 - Feb 2026)
   - Advisor: Prof. Qingyun Wang  
   - Topic: Autonomous Scientific Discovery
 
