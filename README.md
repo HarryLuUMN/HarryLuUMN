@@ -42,7 +42,7 @@ My Research Experience:
   - Advisor: Prof. Andrew Head
   - Topic: Autonomous HCI Research 
 
-- **Research Project Lead** — University of Minnesota (Jan 2024 - Present)
+- **Research Project Lead** — University of Minnesota (Jan 2024 - Dec 2026)
   - Advisor: Prof. Qianwen Wang
   - Topic: AI Sensemaking for Non-expert Users
 
