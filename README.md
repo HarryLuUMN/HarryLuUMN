@@ -28,9 +28,9 @@ Computing · Mathematics · Economics · Statistics
 
 ## About Me
 
-Hi! I'm **Yilin (Harry) Lu**, an incoming research engineer at the **Microsoft**, I got my Bachelor of Arts with Latin Honors with a **triple major in Computer Science, Mathematics, and Quantitative Economics**, and a minor in **Statistical Science**. 
+Hi! I'm **Yilin (Harry) Lu**, an incoming research engineer at the **Microsoft**, I got my Bachelor of Arts with Latin Honors with a **triple major in Computer Science, Mathematics, and Quantitative Economics**, and a minor in **Statistical Science** at the University of Minnesota. 
 
-My research interests mainly focus in two directions: (1) develop interactive systems to help non-AI experts make sense with AI; (2) develop Human-AI collaborative technologies for scientific discovery at the University of Minnesota. 
+My research interests mainly focus in two directions: (1) develop interactive systems to help non-AI experts make sense with AI; (2) develop Human-AI collaborative technologies for scientific discovery. 
 
 My Research Experience:
 
