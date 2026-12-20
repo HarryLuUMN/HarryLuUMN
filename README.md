@@ -19,7 +19,7 @@ Computing · Mathematics · Economics · Statistics
 - **[Agentopia](https://github.com/Visual-Intelligence-UMN/The-Agentopia-Times)** - a framework that helps you understand LLM behaviors in multi-agent systems.
 - **[SciDER](https://harryluumn.github.io/scider-proj-page/)** - an AI scientist that integrates data-centric principles and self-evolved memory.
 - **[gnn-exp](https://pypi.org/project/gnn-exp/0.1.0/)** - a Python package for graph neural network visualization.
-- **[LargeGraphs.jl](https://github.com/HarryLuUMN/LargeGraphs.jl)** - a webGL-based package for large graph rendering in Julia.
+- **[LargeGraphs.jl](https://github.com/HarryLuUMN/LargeGraphs.jl)** - the fastest large graph rendering package in Julia.
 - **[DigitalDrifting](https://harrylu0708.shinyapps.io/digital-convergence/)** - a web visualization for digital growth identification in the US.   
 - **[ScholaVIS](https://github.com/Visual-Intelligence-UMN/scholawrite-vis)** - a visual analytic toolkit for scholarly writing behaviorial analysis. 
 - **[Kandor](https://github.com/HarryLuUMN/kandor)** - an LLM-based simulation engine for world building with a temporal KG memory bank.
