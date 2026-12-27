@@ -28,7 +28,7 @@ Computing · Mathematics · Economics · Statistics
 
 ## About Me
 
-Hi! I'm **Yilin (Harry) Lu**, an incoming research engineer at the **Microsoft**, I got my Bachelor of Arts with Highest Latin Honors with a **triple major in Computer Science, Mathematics, and Quantitative Economics**, and a minor in **Statistical Science** at the University of Minnesota. I'm also the first undergraduate from the University of Minnesota who earned **Runner-up, Outstanding Undergraduate Researcher Award** from the Computing Research Association, the most prestigious undergrad research award in North America. 
+Hi! I'm **Yilin (Harry) Lu**, an incoming research engineer at the **Microsoft**, I got my Bachelor of Arts with Highest Latin Honors with a **triple major in Computer Science, Mathematics, and Quantitative Economics**, and a minor in **Statistical Science** at the University of Minnesota. I'm also **the FIRST undergraduate** from the University of Minnesota who earned **Runner-up, Outstanding Undergraduate Researcher Award** from the Computing Research Association, the most prestigious undergraduate computing research award in North America. 
 
 My research interests mainly focus in two directions: (1) develop interactive systems to help non-AI experts make sense with AI; (2) develop Human-AI collaborative technologies for scientific discovery. 
 
